@@ -1,0 +1,10 @@
+{
+  "name": "internal/qa-bugtrack",
+  "description": "Lightweight test case and bug management system",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "phpoffice/phpspreadsheet": "*",
+    "dompdf/dompdf": "*"
+  }
+}
